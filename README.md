@@ -33,9 +33,9 @@
 ```yaml
 name: "Raghav Mukherjee"
 role: "Full-Stack Developer | AI/ML Enthusiast | Systems Builder"
-core_languages: ["Java", "C++", "C", "Python", "JavaScript", "TypeScript"]
+core_languages: ["Java", "C++", "C", "Python", "JavaScript"]
 focus_areas:
-  - "Full-Stack Web Development (React, Next.js, Node.js, Spring)"
+  - "Full-Stack Web Development (React, Node.js, Spring)"
   - "AI/ML Model Integration & Intelligent Pipelines"
   - "Scalable Cloud & Microservice Architecture (AWS, Docker, Kubernetes, Redis)"
 engineering_fundamentals: ["Data Structures & Algorithms", "System Design", "DBMS", "Low-Latency Systems"]
@@ -50,34 +50,34 @@ engineering_fundamentals: ["Data Structures & Algorithms", "System Design", "DBM
   <tr>
     <td align="center" width="33%">
       <h4>Languages</h4>
-      <img src="https://skillicons.dev/icons?i=java,cpp,c,python,js,ts&perline=6" alt="Languages" />
-      <br/><sub><code>Java</code> • <code>C++</code> • <code>C</code> • <code>Python</code> • <code>JS</code> • <code>TS</code></sub>
+      <img src="https://skillicons.dev/icons?i=java,cpp,c,python,js&perline=6" alt="Languages" />
+      <br/><sub><code>Java</code> • <code>C++</code> • <code>C</code> • <code>Python</code> • <code>JS</code></sub>
     </td>
     <td align="center" width="33%">
       <h4>Frontend & UI</h4>
-      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,html,css&perline=6" alt="Frontend" />
-      <br/><sub><code>React</code> • <code>Next.js</code> • <code>Tailwind</code> • <code>Redux</code></sub>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&perline=6" alt="Frontend" />
+      <br/><sub><code>React</code> • <code>Next.js</code> • <code>Tailwind</code></sub>
     </td>
     <td align="center" width="33%">
       <h4>Backend & APIs</h4>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,spring,fastapi,graphql,postman&perline=6" alt="Backend" />
-      <br/><sub><code>Node.js</code> • <code>Express</code> • <code>Spring</code> • <code>FastAPI</code></sub>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,spring,graphql,postman&perline=6" alt="Backend" />
+      <br/><sub><code>Node.js</code> • <code>Express</code> • <code>Spring</code></sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
       <h4>Databases & Cache</h4>
-      <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,prisma&perline=5" alt="Databases" />
+      <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis&perline=5" alt="Databases" />
       <br/><sub><code>MongoDB</code> • <code>MySQL</code> • <code>PostgreSQL</code> • <code>Redis</code></sub>
     </td>
     <td align="center" width="33%">
       <h4>AI / Machine Learning</h4>
-      <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=4" alt="AI/ML" />
-      <br/><sub><code>PyTorch</code> • <code>TensorFlow</code> • <code>Scikit-Learn</code> • <code>OpenCV</code></sub>
+      <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&perline=4" alt="AI/ML" />
+      <br/><sub><code>PyTorch</code> • <code>TensorFlow</code> • <code>Scikit-Learn</code></sub>
     </td>
     <td align="center" width="33%">
       <h4>DevOps & Cloud</h4>
-      <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,githubactions,linux&perline=6" alt="DevOps" />
+      <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,linux&perline=6" alt="DevOps" />
       <br/><sub><code>AWS</code> • <code>Docker</code> • <code>Kubernetes</code> • <code>Git</code> • <code>Linux</code></sub>
     </td>
   </tr>
