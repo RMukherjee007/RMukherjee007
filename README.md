@@ -55,8 +55,8 @@ engineering_fundamentals: ["Data Structures & Algorithms", "System Design", "DBM
     </td>
     <td align="center" width="33%">
       <h4>Frontend & UI</h4>
-      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&perline=6" alt="Frontend" />
-      <br/><sub><code>React</code> • <code>Next.js</code> • <code>Tailwind</code></sub>
+      <img src="https://skillicons.dev/icons?i=react,tailwind,html,css&perline=6" alt="Frontend" />
+      <br/><sub><code>React</code> • <code>Tailwind</code></sub>
     </td>
     <td align="center" width="33%">
       <h4>Backend & APIs</h4>
